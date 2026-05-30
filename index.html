@@ -1,215 +1,248 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Registration | Full Stack Development - Anjuman-e-Huda</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap');
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thank You</title>
 
-        body {
-            font-family: 'Inter', system-ui, sans-serif;
-        }
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-        .heading-font {
-            font-family: 'Playfair Display', sans-serif;
-        }
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
 
-        .input-focus:focus {
-            box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.2);
-            border-color: #1e3a8a;
-        }
-    </style>
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#f8fafc,#eef6ff);
+    padding:20px;
+}
+
+.container{
+    max-width:700px;
+    width:100%;
+}
+
+.card{
+    background:#fff;
+    padding:50px 40px;
+    border-radius:24px;
+    text-align:center;
+    box-shadow:0 20px 60px rgba(0,0,0,0.08);
+    position:relative;
+    overflow:hidden;
+}
+
+.card::before{
+    content:'';
+    position:absolute;
+    top:-150px;
+    right:-150px;
+    width:300px;
+    height:300px;
+    background:rgba(34,197,94,0.08);
+    border-radius:50%;
+}
+
+.success-icon{
+    width:90px;
+    height:90px;
+    background:#22c55e;
+    margin:0 auto 25px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    font-size:42px;
+    animation:pop .6s ease;
+}
+
+@keyframes pop{
+    0%{
+        transform:scale(0);
+    }
+    100%{
+        transform:scale(1);
+    }
+}
+
+h1{
+    font-size:42px;
+    color:#0f172a;
+    margin-bottom:12px;
+}
+
+.subtitle{
+    font-size:18px;
+    color:#64748b;
+    line-height:1.7;
+    margin-bottom:35px;
+}
+
+.steps{
+    display:grid;
+    gap:16px;
+    margin-bottom:35px;
+}
+
+.step{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    background:#f8fafc;
+    padding:16px 20px;
+    border-radius:14px;
+    text-align:left;
+}
+
+.step-icon{
+    color:#22c55e;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.step-text{
+    color:#334155;
+    font-size:15px;
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:14px 28px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-primary{
+    background:#2563eb;
+    color:white;
+}
+
+.btn-primary:hover{
+    background:#1d4ed8;
+    transform:translateY(-2px);
+}
+
+.btn-secondary{
+    background:#eef2ff;
+    color:#2563eb;
+}
+
+.btn-secondary:hover{
+    background:#dbeafe;
+}
+
+.footer{
+    margin-top:35px;
+    padding-top:25px;
+    border-top:1px solid #e2e8f0;
+    color:#64748b;
+    font-size:14px;
+}
+
+.rating{
+    margin-top:15px;
+    color:#f59e0b;
+    font-size:18px;
+}
+
+@media(max-width:768px){
+
+    .card{
+        padding:35px 25px;
+    }
+
+    h1{
+        font-size:32px;
+    }
+
+    .subtitle{
+        font-size:16px;
+    }
+
+    .buttons{
+        flex-direction:column;
+    }
+
+    .btn{
+        width:100%;
+    }
+}
+</style>
 </head>
 
-<body class="bg-gradient-to-br from-blue-50 via-white to-emerald-50 min-h-screen py-8 px-4">
-    <div class="max-w-2xl mx-auto">
-        <div class="text-center mb-8">
-            <div class="inline-flex items-center gap-3 bg-white rounded-2xl shadow-md px-6 py-3 mb-6">
-                <div class="w-12 h-12 bg-blue-700 text-white rounded-xl flex items-center justify-center text-3xl">🕌
-                </div>
-                <h1 class="heading-font text-3xl font-bold text-blue-900">Anjuman-e-Huda</h1>
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <div class="success-icon">
+            ✓
+        </div>
+
+        <h1>Thank You!</h1>
+
+        <p class="subtitle">
+            Your submission has been received successfully.
+            Our team is reviewing your request and will get back to you shortly.
+        </p>
+
+        <div class="steps">
+            <div class="step">
+                <div class="step-icon">✓</div>
+                <div class="step-text">Confirmation email has been sent.</div>
             </div>
-            <h2 class="text-4xl font-bold heading-font text-gray-900 mb-2">Full Stack Development</h2>
-            <p class="text-gray-600">"Programming isn't about what you know; it's about what you can figure out."</p>
+
+            <div class="step">
+                <div class="step-icon">✓</div>
+                <div class="step-text">Our team is reviewing your information.</div>
+            </div>
+
+            <div class="step">
+                <div class="step-icon">✓</div>
+                <div class="step-text">Expect a response within 24 hours.</div>
+            </div>
         </div>
 
-        <div class="bg-white rounded-3xl shadow-xl p-8 md:p-10">
-            <form id="regForm" class="space-y-8">
+        <div class="buttons">
+            <a href="#" class="btn btn-primary">
+                Go To Dashboard
+            </a>
 
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div>
-                        <label class="block text-sm font-medium text-gray-700 mb-1.5">Admission Number</label>
-                        <input type="text" name="data[StnAddNo]" placeholder="e.g. AH-2026-001" required
-                            class="input-focus w-full px-5 py-3 border border-gray-300 rounded-2xl">
-                    </div>
-                    <div>
-                        <label class="block text-sm font-medium text-gray-700 mb-1.5">Student Full Name</label>
-                        <input type="text" name="data[Student_Name]" placeholder="Your Full Name" required
-                            class="input-focus w-full px-5 py-3 border border-gray-300 rounded-2xl">
-                    </div>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div>
-                        <label class="block text-sm font-medium text-gray-700 mb-1.5">Class Range</label>
-                        <select name="data[Student_Class]" required
-                            class="input-focus w-full px-5 py-3 border border-gray-300 rounded-2xl bg-white">
-                            <option value="">Select Class Range</option>
-                            <option value="Under_7">Under 7</option>
-                            <option value="Under_9">Under 9</option>
-                            <option value="Under_10">Under 10</option>
-                            <option value="Under_12">Under 12</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label class="block text-sm font-medium text-gray-700 mb-1.5">Campus</label>
-                        <select name="data[Stn_Campus]" required
-                            class="input-focus w-full px-5 py-3 border border-gray-300 rounded-2xl bg-white">
-                            <option value="">Select Campus</option>
-                            <option value="DHIU">Darul Huda Islamic University</option>
-                            <option value="DH_Bengal">Darul Huda Bengal</option>
-                            <option value="DH_Assam">Darul Huda Assam</option>
-                            <option value="DH_Pongunoor">Darul Huda Pongunoor</option>
-                            <option value="DH_Maharashtra">Quwwat ul Islam</option>
-                            <option value="Other">Other</option>
-                        </select>
-                    </div>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div>
-                        <label class="block text-sm font-medium text-gray-700 mb-1.5">Joining From</label>
-                        <select name="data[Stn_Joining]" required
-                            class="input-focus w-full px-5 py-3 border border-gray-300 rounded-2xl bg-white">
-                            <option value="">Select Option</option>
-                            <option value="From_DH">From DH</option>
-                            <option value="From_Home">From Home</option>
-                            <option value="From_Dh_Branch">From DH Branch</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label class="block text-sm font-medium text-gray-700 mb-1.5">Coding Experience</label>
-                        <select name="data[Stn_Capabitly]" required
-                            class="input-focus w-full px-5 py-3 border border-gray-300 rounded-2xl bg-white">
-                            <option value="">Select Experience</option>
-                            <option value="Not_Yet!">Not Yet!</option>
-                            <option value="Little_Bit!">Little Bit!</option>
-                            <option value="InterMediate!">Intermediate</option>
-                            <option value="Advanced!!">Advanced!</option>
-                        </select>
-                    </div>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <div>
-                        <label class="block text-sm font-medium text-gray-700 mb-1.5">Father's Name</label>
-                        <input type="text" name="data[Student_Father]" placeholder="Father Name" required
-                            class="input-focus w-full px-5 py-3 border border-gray-300 rounded-2xl">
-                    </div>
-                    <div>
-                        <label class="block text-sm font-medium text-gray-700 mb-1.5">State</label>
-                        <input type="text" name="data[Stn_State]" placeholder="Your State." required
-                            class="input-focus w-full px-5 py-3 border border-gray-300 rounded-2xl">
-                    </div>
-                    <div>
-                        <label class="block text-sm font-medium text-gray-700 mb-1.5">DH Related?</label>
-
-                        <select name="data[IsFromDhFmly]" required
-                            class="input-focus w-full px-5 py-3 border border-gray-300 rounded-2xl bg-white">
-                            <option value="Yes">Yes!</option>
-                            <option value="No">No!</option>
-                        </select>
-                    </div>
-                </div>
-
-                <div id="serverMsg" class="hidden rounded-2xl px-4 py-3 text-sm"></div>
-
-                <button type="submit" id="submitBtn"
-                    class="w-full bg-blue-700 hover:bg-blue-800 text-white font-semibold py-4 rounded-2xl flex items-center justify-center gap-3 transition-all">
-                    <span id="btnText">Register Now</span>
-                    <i id="btnSpinner" class="fa-solid fa-spinner animate-spin hidden"></i>
-                </button>
-            </form>
+            <a href="#" class="btn btn-secondary">
+                Explore More
+            </a>
         </div>
+
+        <div class="footer">
+            Need help? Contact anjumanniics2627@gmail.com
+
+            <div class="rating">
+                ★★★★★
+            </div>
+
+            Trusted by 10,000+ happy customers
+        </div>
+
     </div>
+</div>
 
-    <script>
-        const form = document.getElementById('regForm');
-        const serverMsg = document.getElementById('serverMsg');
-        const SUPABASE_URL = 'https://xprlayjalwvmefstjobz.supabase.co';
-        const SUPABASE_KEY = 'sb_publishable_37EYawmUsreUh5j7OtMnkA_1KvW8I0m'; // ⚠️ Exposing this in client is risky!
-
-        form.addEventListener('submit', async (e) => {
-            e.preventDefault();
-            const submitBtn = document.getElementById('submitBtn');
-            const btnText = document.getElementById('btnText');
-            const btnSpinner = document.getElementById('btnSpinner');
-
-            submitBtn.disabled = true;
-            btnText.textContent = 'Submitting...';
-            btnSpinner.classList.remove('hidden');
-            serverMsg.classList.add('hidden');
-
-            // Reset message classes
-            serverMsg.className = 'rounded-2xl px-4 py-3 text-sm border';
-
-            try {
-                const formData = new FormData(form);
-                const payload = {
-                    StnAddNo: formData.get('data[StnAddNo]'),
-                    Student_Name: formData.get('data[Student_Name]'),
-                    Student_Class: formData.get('data[Student_Class]'),
-                    Stn_Campus: formData.get('data[Stn_Campus]'),
-                    Stn_Joining: formData.get('data[Stn_Joining]'),
-                    Stn_Capabitly: formData.get('data[Stn_Capabitly]'),
-                    Student_Father: formData.get('data[Student_Father]'),
-                    Stn_State: formData.get('data[Stn_State]'),
-                    IsFromDhFmly: formData.get('data[IsFromDhFmly]')
-                };
-
-                const response = await fetch(`${SUPABASE_URL}/rest/v1/FullStack`, {
-                    method: 'POST',
-                    headers: {
-                        'apikey': SUPABASE_KEY,
-                        'Authorization': `Bearer ${SUPABASE_KEY}`,
-                        'Content-Type': 'application/json',
-                        'Prefer': 'return=minimal'
-                    },
-                    body: JSON.stringify(payload)
-                });
-
-                if (response.ok) {
-                    showMessage('✅ Registration Successful! Welcome to the program.', 'success');
-                    form.reset();
-                } else {
-                    const errorData = await response.json();
-                    console.error('Supabase error:', errorData);
-                    showMessage(`❌ Error: ${errorData.message || 'Submission failed'}`, 'error');
-                }
-            } catch (err) {
-                console.error('Network error:', err);
-                showMessage('❌ Network error. Please check your internet.', 'error');
-            } finally {
-                submitBtn.disabled = false;
-                btnText.textContent = 'Register Now';
-                btnSpinner.classList.add('hidden');
-            }
-        });
-
-        function showMessage(msg, type) {
-            serverMsg.innerHTML = msg;
-            serverMsg.classList.remove('hidden');
-            if (type === 'success') {
-                serverMsg.classList.add('bg-emerald-50', 'border-emerald-200', 'text-emerald-700');
-            } else {
-                serverMsg.classList.add('bg-red-50', 'border-red-200', 'text-red-700');
-            }
-        }
-    </script>
 </body>
-
 </html>
+```
